@@ -4,13 +4,13 @@
     <objectType typeId="30472e15-eb5f-46f3-9fb4-6cefc2cfd8c4" valueTypeId="ce7a2dd6-1f22-420d-bfdb-a4d0fa344381"/>
     <managerType typeId="e3ad2506-a83a-4d2d-ac55-40438088c447" valueTypeId="bba28011-3c6d-4ba5-b00d-c8f4f3944073"/>
   </producedTypes>
-  <name>МассовоеСозданиеАктов</name>
+  <name>ВКМ_МассовоеСозданиеАктов</name>
   <synonym>
     <key>ru</key>
-    <value>Массовое создание актов</value>
+    <value>ВКМ массовое создание актов</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
-  <defaultForm>DataProcessor.МассовоеСозданиеАктов.Form.Форма</defaultForm>
+  <defaultForm>DataProcessor.ВКМ_МассовоеСозданиеАктов.Form.Форма</defaultForm>
   <attributes uuid="9d52a1c8-dbba-4189-a712-339660ca4f7a">
     <name>Период</name>
     <synonym>
