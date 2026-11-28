@@ -630,6 +630,10 @@
   <roles>Role.ВКМ_АвтоматическоеСозданиеРеализаций</roles>
   <roles>Role.ВКМ_РасчетЗарплаты</roles>
   <roles>Role.ВКМ_ПланированиеОтпусков</roles>
+  <roles>Role.ВКМ_ВыработкаСпециалистов</roles>
+  <roles>Role.ВКМ_АнализВыставленныхАктов</roles>
+  <roles>Role.ВКМ_РасчетыССотрудниками</roles>
+  <roles>Role.ВКМ_РасходЗапланированныхОтпусков</roles>
   <commonTemplates>CommonTemplate.ДанныеПечатиОбщиеРеквизиты</commonTemplates>
   <commonTemplates>CommonTemplate.ДанныеПечатиРегистрСимволов</commonTemplates>
   <commonTemplates>CommonTemplate.ИнструкцияКакВыполнитьНастройкуМакетаOfficeOpen</commonTemplates>
